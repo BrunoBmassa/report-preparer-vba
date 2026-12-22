@@ -1,0 +1,6 @@
+# Módulos VBA: guardados em UTF-8 no repositório e gravados em Windows-1252 + CRLF
+# no checkout, que é o que o editor do VBA importa sem estragar os acentos.
+*.bas text eol=crlf working-tree-encoding=CP1252
+*.cls text eol=crlf working-tree-encoding=CP1252
+*.frm text eol=crlf working-tree-encoding=CP1252
+*.xlsx binary
