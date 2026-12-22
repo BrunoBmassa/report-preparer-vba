@@ -1,0 +1,13 @@
+# Pastas de trabalho reais (com relatórios do dia) nunca vão para o git
+*.xlsm
+*.xlsb
+*.xls
+*.xlsx
+!exemplos/Preparador_Relatorios_exemplo.xlsx
+~$*
+
+# Logos
+*.png
+*.jpg
+
+__pycache__/
