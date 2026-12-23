@@ -2,6 +2,13 @@
 
 > **EN:** Excel VBA workbook that standardizes, in one click, the daily reports of a collection operation (mailing, mass campaigns, call attempts and agents) from a single menu.
 
+![Aba Menu montada pela macro `CriarMenu` (ilustração da tela).](docs/menu.png)
+<sub>Aba Menu montada pela macro `CriarMenu` (ilustração da tela).</sub>
+
+![Aba Mailing como vem exportada do sistema: cabeçalho deslocado, contrato faltando e chave incompleta — o que a macro corrige.](docs/mailing-bruto.png)
+<sub>Aba Mailing como vem exportada do sistema: cabeçalho deslocado, contrato faltando e chave incompleta — o que a macro corrige.</sub>
+
+
 Pasta de trabalho com macros que padroniza, com um clique, os relatórios diários de uma operação de cobrança. Ela deixa mailing, massivas, tentativas de ligação e operadores prontos para postar no discador e nas campanhas, a partir de um menu único.
 
 > Versão anonimizada para portfólio. Nomes de pessoas, cliente, sistema e logos foram retirados; os dados do exemplo são fictícios.
